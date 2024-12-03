@@ -3,6 +3,8 @@
 
 #ignore node_modules directory
 node_modules/
+env/
+__pycache__
 
 #ignore all .env files
 *.env
