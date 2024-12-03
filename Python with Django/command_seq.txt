@@ -1,0 +1,18 @@
+
+  Id     Duration CommandLine
+  --     -------- -----------
+   1        0.182 try { . "c:\Users\SouLChinu\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\wor…
+   2        0.127 virtualenv env
+   3        0.076 source env/Scripts/activate
+   4        8.560 pip install django
+   5        3.696 python -m pip install -U pip
+   6        0.269 django-admin startproject puddle
+   7        0.018 cd 'puddle'
+   8        0.516 py manage.py startserver
+   9        0.497 py manage.py help
+  10       26.371 py manage.py runserver
+  11        0.484 python manage.py startapp core
+  12        0.465 python manage.py startapp core
+  13        0.108 get-history
+  14        0.040 get-history | out-file 'command_seq.txt'
+
