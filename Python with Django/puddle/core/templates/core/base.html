@@ -17,7 +17,7 @@
         >
         <a href="/" class="text-lg font-semibold hover:text-gray-200">Browse</a>
         <a
-          href="/"
+          href="{% url 'core:signup'%}"
           class="px-6 py-3 text-lg font-semibold bg-teal-500 text-white rounded-xl hover:bg-teal-700"
           >Sign up</a
         >
@@ -45,7 +45,7 @@
             >
           </li>
           <li>
-            <a href="{% url "contacts" %}" class="text-lg text-teal-500 hover:text-teal-700"
+            <a href="{% url "core:contacts" %}" class="text-lg text-teal-500 hover:text-teal-700"
               >Contact</a
             >
           </li>
