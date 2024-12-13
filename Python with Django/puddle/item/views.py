@@ -28,4 +28,9 @@ def new(req):
     return render(req, "item/form.html", {"form": form,'title':'New Item'})
 
 
+@login_required
+def delete(req,pk):
+    items=get_object_or_404(Item,pk=pk,created_by=req.user)
+    items.delete()
+    return redirect('dashboard:index')
 # Create your views here.

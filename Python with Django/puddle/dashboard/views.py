@@ -1,4 +1,4 @@
-from django.shortcuts import render
+from django.shortcuts import get_object_or_404, render
 from django.contrib.auth.decorators import login_required
 
 # Create your views here.
@@ -12,3 +12,4 @@ def index(req):
         req,'dashboard/index.html',
         {"items": items},
     )
+
