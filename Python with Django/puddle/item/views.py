@@ -1,5 +1,7 @@
-from django.shortcuts import get_object_or_404, render
+from django.shortcuts import get_object_or_404, redirect, render
 from .models import Item
+from django.contrib.auth.decorators import login_required
+from .forms import NewItemForm
 
 
 def detail(request, pk):
@@ -10,6 +12,20 @@ def detail(request, pk):
     return render(
         request, "item/detail.html", {"item": item, "related_items": related_items}
     )
+
+
+@login_required
+def new(req):
+    if(req.method=="POST"):
+        form = NewItemForm(req.POST,req.FILES)
+        if form.is_valid():
+            item= form.save(commit=False)
+            item.created_by= req.user
+            item.save()
+            
+            return redirect('item:detail',pk=item.id)
+    form = NewItemForm()
+    return render(req, "item/form.html", {"form": form,'title':'New Item'})
 
 
 # Create your views here.

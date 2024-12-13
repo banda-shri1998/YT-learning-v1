@@ -15,7 +15,7 @@ class LoginForm(AuthenticationForm):
     password1 = forms.CharField(
         widget=forms.PasswordInput(
             attrs={
-                "placeholder": "Create A strong password",
+                "placeholder": "Your Password",
                 "class": "w-full px-6 py-4 rounded-xl",
             }
         )
