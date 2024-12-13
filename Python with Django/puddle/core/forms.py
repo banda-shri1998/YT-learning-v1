@@ -1,6 +1,25 @@
 from django import forms
-from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth.forms import UserCreationForm, AuthenticationForm
 from django.contrib.auth.models import User, UserManager
+
+
+class LoginForm(AuthenticationForm):
+    username = forms.CharField(
+        widget=forms.TextInput(
+            attrs={
+                "placeholder": "Your Username",
+                "class": "w-full px-6 py-4 rounded-xl",
+            }
+        )
+    )
+    password1 = forms.CharField(
+        widget=forms.PasswordInput(
+            attrs={
+                "placeholder": "Create A strong password",
+                "class": "w-full px-6 py-4 rounded-xl",
+            }
+        )
+    )
 
 
 class SignUpForm(UserCreationForm):
