@@ -1,7 +1,7 @@
 from django.shortcuts import get_object_or_404, redirect, render
 from .models import Item
 from django.contrib.auth.decorators import login_required
-from .forms import NewItemForm
+from .forms import EditItemForm, NewItemForm
 
 
 def detail(request, pk):
@@ -34,3 +34,17 @@ def delete(req,pk):
     items.delete()
     return redirect('dashboard:index')
 # Create your views here.
+
+
+@login_required
+def edit(req, pk):
+    item = get_object_or_404(Item, pk=pk, created_by=req.user)
+    if req.method == "POST":
+        form = EditItemForm(req.POST, req.FILES, instance=item)
+        if form.is_valid():
+            form.save()
+
+            return redirect("item:detail", pk=pk)
+    else:
+        form = EditItemForm(instance=item)
+    return render(req, "item/form.html", {"form": form, "title": "Edit Item"})

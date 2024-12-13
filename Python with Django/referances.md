@@ -7,3 +7,6 @@
 5. [Adding new User](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=3356s)
 6. [Validating User Login](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=4206s)
 7. [adding Item in shop by logged in user](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=4544s)
+8. [Adding Dashboard to user login to see what items they added](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=5305s)
+9. [added functionality to delete those item which User added](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=5556s)
+10. [Added Edit Feature to added items by user](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=5818s)
