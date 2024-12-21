@@ -1,7 +1,10 @@
+from urllib import response
 from django.shortcuts import redirect, render
 
 from item.models import Catergory, Item
 from .forms import SignUpForm
+from django.contrib.auth import logout
+from django.contrib.auth.decorators import login_required
 
 
 # Create your views here.
@@ -26,3 +29,11 @@ def signup(request):
     else:
         form = SignUpForm()
     return render(request, "core/signup.html", {"form": form})
+
+
+# @login_required
+def customer_logout(request):
+    logout(request)
+    response = redirect("core:index")
+    response.delete_cookie("sessionid")
+    return response

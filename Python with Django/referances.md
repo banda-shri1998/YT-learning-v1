@@ -11,3 +11,4 @@
 9. [added functionality to delete those item which User added](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=5556s)
 10. [Added Edit Feature to added items by user](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=5818s)
 11. [Searching and Filtering items](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=6001s)
+12. [Addind inbox feature to chat with seller](https://www.youtube.com/watch?v=ZxMB6Njs3ck&list=PLWKjhJtqVAbn21gs5UnLhCQ82f923WCgM&index=4&t=6823s)

@@ -12,7 +12,7 @@ class LoginForm(AuthenticationForm):
             }
         )
     )
-    password1 = forms.CharField(
+    password = forms.CharField(
         widget=forms.PasswordInput(
             attrs={
                 "placeholder": "Your Password",

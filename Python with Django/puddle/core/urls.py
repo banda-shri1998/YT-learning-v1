@@ -17,4 +17,5 @@ urlpatterns = [
         ),
         name="login",
     ),
+    path("logout/", views.customer_logout, name="logout"),
 ]

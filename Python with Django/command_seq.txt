@@ -16,3 +16,6 @@
   13        0.108 get-history
   14        0.040 get-history | out-file 'command_seq.txt'
   15        0.523 py manage.py startapp dashboard
+  16        0.458 py manage.py startapp conversation
+  17        0.656 python manage.py makemigrations
+  18        0.617 python manage.py migrate
